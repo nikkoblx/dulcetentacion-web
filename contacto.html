@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Contacta con Dulce Tentación, visítanos en Calle Morales Bermúdez 390, Huaral, o realiza tu pedido por WhatsApp.">
+    <title>Contacto | Dulce Tentación</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Lobster&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <header class="header">
+        <div class="logo-container">
+            <img src="img/logo.png" alt="Logo Dulce Tentación" class="logo animate-pop">
+            <span class="brand-name">Dulce Tentación</span>
+        </div>
+        <nav class="nav-menu" id="navMenu">
+            <a href="index.html">Inicio</a>
+            <a href="nosotros.html">Nosotros</a>
+            <a href="carta.html">Carta</a>
+            <a href="contacto.html" class="active">Contacto</a>
+        </nav>
+        <div class="menu-toggle" id="menuToggle">
+            <i class="fas fa-bars"></i>
+        </div>
+    </header>
+    <main class="contact-page">
+        <section class="hero-banner hero-banner-contact" aria-label="Contacto y ubicación">
+            <div class="hero-content animate-fade-in">
+                <h1>Nos encantará recibirte</h1>
+                <p>Visítanos o escríbenos para hacer tu pedido. Estamos aquí para ayudarte.</p>
+            </div>
+        </section>
+        <section class="contact-content-shell section-shell" id="contact-details">
+            <div class="contact-intro section-heading animate-on-scroll">
+                <span class="eyebrow">Hablemos</span>
+                <h2>Todo lo que necesitas para encontrarnos</h2>
+            </div>
+            <section class="contact-info-strip animate-on-scroll">
+                <div class="contact-highlight-card">
+                    <div class="icon-circle"><i class="fas fa-map-marker-alt"></i></div>
+                    <h3>Dirección del Local</h3>
+                    <p>Calle Morales Bermúdez 390</p>
+                    <span>Huaral, Lima - Perú</span>
+                </div>
+
+                <div class="contact-highlight-card">
+                    <div class="icon-circle"><i class="fas fa-phone"></i></div>
+                    <h3>Teléfono / WhatsApp</h3>
+                    <p>246-3733</p>
+                    <p>912339775</p>
+                </div>
+
+                <div class="contact-highlight-card">
+                    <div class="icon-circle"><i class="fas fa-clock"></i></div>
+                    <h3>Horario de Atención</h3>
+                    <p>Martes a Domingo</p>
+                    <span>8:00 a.m. - 10:00 p.m.</span>
+                </div>
+
+                <div class="contact-highlight-card">
+                    <div class="icon-circle"><i class="fas fa-share-alt"></i></div>
+                    <h3>Redes Sociales</h3>
+                    <p>@dulcetentacionhuaral</p>
+                    <div class="social-pills">
+                        <a href="https://www.facebook.com/media/set/?set=a.100069570615850" target="_blank"
+                            rel="noopener" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://www.instagram.com/dulcetentacionhuaral/" target="_blank" rel="noopener"
+                            title="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="https://www.tiktok.com/@dulcetentacionhuaral" target="_blank" rel="noopener"
+                            title="TikTok"><i class="fab fa-tiktok"></i></a>
+                    </div>
+                </div>
+            </section>
+            <section class="contact-main-grid contact-workspace">
+                <div class="contact-form-box animate-on-scroll">
+                    <h2><i class="fas fa-paper-plane"></i> Envíanos tu consulta</h2>
+                    <p>¿Deseas cotizar una torta entera o reservar una mesa? Escríbenos aquí:</p>
+                    <form id="contactForm" class="styled-form">
+                        <div class="form-group">
+                            <label for="nombre">Nombre Completo</label>
+                            <input type="text" id="nombre" name="nombre" autocomplete="name"
+                                placeholder="Ej. María López" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="telefono">Celular</label>
+                            <input type="tel" id="telefono" name="telefono" autocomplete="tel"
+                                placeholder="Ej. 987 654 321" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="motivo">Motivo</label>
+                            <select id="motivo" name="motivo">
+                                <option value="Pedido Delivery">Pedido Delivery</option>
+                                <option value="Cotización de Torta">Cotización de Torta Entera / Mediana</option>
+                                <option value="Reserva en Local">Reserva en Local</option>
+                                <option value="Consulta General">Consulta General</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="mensaje">Mensaje o Pedido</label>
+                            <textarea id="mensaje" name="mensaje" rows="4"
+                                placeholder="Cuéntanos qué deseas pedir o consultar..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block">Enviar por WhatsApp <i
+                                class="fab fa-whatsapp"></i></button>
+                    </form>
+                </div>
+
+                <div class="map-container animate-on-scroll">
+                    <div class="map-header">
+                        <h2><i class="fas fa-map-marked-alt"></i> Nos encontramos en</h2>
+                        <p>Calle Morales Bermúdez 390, Huaral, Perú</p>
+                    </div>
+                    <div class="iframe-wrapper">
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3909.7767579061187!2d-77.2064269!3d-11.496021899999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x91068b8c9c55d1a9%3A0x1d1cdfce8a69e916!2sDulce%20tentaci%C3%B3n!5e0!3m2!1ses-419!2spe!4v1794889361082!5m2!1ses-419!2spe"
+                            width="100%" height="430" style="border:0;" allowfullscreen=""
+                            referrerpolicy="no-referrer-when-downgrade"
+                            title="Mapa de ubicación de Dulce Tentación en Huaral" loading="lazy">
+                        </iframe>
+                    </div>
+                </div>
+            </section>
+        </section>
+
+    </main>
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-col">
+                <h3 class="footer-brand">Dulce Tentación</h3>
+                <p><i class="fas fa-map-marker-alt"></i> Calle Morales Bermúdez 390, Huaral, Perú.</p>
+                <p><i class="fas fa-phone"></i> 246-3733</p>
+                <p><i class="fab fa-whatsapp"></i> 912 339 775</p>
+                <p><i class="fas fa-clock"></i> Mar - Dom: 8:00 a.m. - 10:00 p.m.</p>
+            </div>
+            <div class="footer-col">
+                <h3>Navegación</h3>
+                <ul class="footer-links">
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="nosotros.html">Nosotros</a></li>
+                    <li><a href="carta.html">Nuestra Carta</a></li>
+                    <li><a href="contacto.html">Contacto</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Síguenos</h3>
+                <p>@dulcetentacionhuaral</p>
+                <div class="social-icons">
+                    <a href="https://www.facebook.com/media/set/?set=a.100069570615850" target="_blank"
+                        aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="https://www.instagram.com/dulcetentacionhuaral/" target="_blank" aria-label="Instagram"><i
+                            class="fab fa-instagram"></i></a>
+                    <a href="https://www.tiktok.com/@dulcetentacionhuaral" target="_blank" aria-label="TikTok"><i
+                            class="fab fa-tiktok"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>
